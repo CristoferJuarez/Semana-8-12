@@ -1,1 +1,1 @@
-notas privadas
+<h1>Coca-Cola</h1> echo body { background: red; color: white; } echo console.log('Destapa la felicidad'); echo notas privadas
